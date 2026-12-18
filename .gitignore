@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Run output: scanner CSVs, analysis exports and logs
+/data/
+/logs/
+*.log
+!examples/*.log
+apex_scan_*.csv
+apex_analysis_*.csv
+
+# Third-party page used by the v1 screening step (save your own copy locally)
+v1/screening/halal_crypto.html
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
