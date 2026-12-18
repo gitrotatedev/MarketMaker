@@ -1,0 +1,110 @@
+# Trimmed excerpt of the live run on 6 January 2026 (14:15 to 22:50, UK time), produced by the
+# pre-clean-up code. '[...]' marks removed lines. Order and fill quantities and per-coin
+# position values are masked. The win/loss counts at the end were affected by a cost-basis
+# bug (since fixed) and should not be read as profit; see the README.
+2026-01-06 14:15:13,763 - ApexMain - INFO - ================================================================================
+2026-01-06 14:15:13,765 - ApexMain - INFO - APEX HARVESTER - LIVE $100 MULTI-COIN TEST
+2026-01-06 14:15:13,766 - ApexMain - INFO - ================================================================================
+2026-01-06 14:15:13,766 - ApexMain - INFO - Scanner CSV found: apex_scan_20260105_172219.csv
+2026-01-06 14:15:16,530 - ApexMain - INFO - Kraken connected (1426 markets)
+2026-01-06 14:15:16,530 - RiskManager - INFO -   Risk Manager initialized
+2026-01-06 14:15:16,530 - RiskManager - INFO -   Max Capital: $170
+2026-01-06 14:15:16,531 - RiskManager - INFO -   Max Position: $25 per coin
+2026-01-06 14:15:16,531 - RiskManager - INFO -   Stop Loss: 6.48%
+2026-01-06 14:15:16,531 - ApexMain - INFO - PONKE/USD validated
+2026-01-06 14:15:16,531 - ApexMain - INFO - STORJ/USD validated
+2026-01-06 14:15:16,532 - ApexMain - INFO - AIOZ/USD validated
+2026-01-06 14:15:16,532 - ApexMain - INFO - SNEK/USD validated
+2026-01-06 14:15:16,532 - ApexMain - INFO - MOVR/USD validated
+2026-01-06 14:15:16,532 - ApexMain - INFO - GARI/USD validated
+2026-01-06 14:15:16,532 - ApexMain - INFO - NPC/USD validated
+2026-01-06 14:15:16,533 - ApexMain - INFO - Trading 7 coins: PONKE/USD, STORJ/USD, AIOZ/USD, SNEK/USD, MOVR/USD, GARI/USD, NPC/USD
+2026-01-06 14:15:16,533 - ApexMain - INFO - ================================================================================
+2026-01-06 14:15:16,533 - ApexMain - INFO - STARTING WORKERS
+2026-01-06 14:15:16,533 - ApexMain - INFO - ================================================================================
+2026-01-06 14:15:16,533 - ApexMain - INFO -  Press Ctrl+C to stop gracefully
+2026-01-06 14:15:16,534 - ApexMain - INFO - ================================================================================
+2026-01-06 14:15:16,534 - ApexHarvester - INFO - PONKE/USD worker starting
+2026-01-06 14:15:16,534 - ApexHarvester - INFO - PONKE/USD ready (min: $10.0)
+2026-01-06 14:15:16,534 - ApexHarvester - INFO - STORJ/USD worker starting
+2026-01-06 14:15:16,535 - ApexHarvester - INFO - STORJ/USD ready (min: $10.0)
+2026-01-06 14:15:16,535 - ApexHarvester - INFO - AIOZ/USD worker starting
+2026-01-06 14:15:16,535 - ApexHarvester - INFO - AIOZ/USD ready (min: $10.0)
+2026-01-06 14:15:16,535 - ApexHarvester - INFO - SNEK/USD worker starting
+2026-01-06 14:15:16,535 - ApexHarvester - INFO - SNEK/USD ready (min: $10.0)
+2026-01-06 14:15:16,536 - ApexHarvester - INFO - MOVR/USD worker starting
+2026-01-06 14:15:16,536 - ApexHarvester - INFO - MOVR/USD ready (min: $10.0)
+2026-01-06 14:15:16,536 - ApexHarvester - INFO - GARI/USD worker starting
+2026-01-06 14:15:16,536 - ApexHarvester - INFO - GARI/USD ready (min: $10.0)
+2026-01-06 14:15:16,536 - ApexHarvester - INFO - NPC/USD worker starting
+2026-01-06 14:15:16,537 - ApexHarvester - INFO - NPC/USD ready (min: $10.0)
+[...]
+2026-01-06 14:16:48,630 - ApexHarvester - INFO - ASK: [qty] @ $0.06702
+2026-01-06 14:16:48,630 - ApexHarvester - INFO - PONKE/USD: $0.0668 | 58.4bps | HARVESTER | Pos: $[..]
+2026-01-06 14:16:48,642 - ApexHarvester - INFO - BID: [qty] @ $0.001221
+2026-01-06 14:16:48,648 - ApexHarvester - INFO - ASK: [qty] @ $0.014339
+2026-01-06 14:16:48,649 - ApexHarvester - INFO - NPC/USD: $0.0143 | 34.9bps | CAUTIOUS | Pos: $[..]
+2026-01-06 14:16:48,673 - ApexHarvester - INFO - GARI/USD: $0.0012 | 25.5bps | CAUTIOUS | Pos: $[..]
+2026-01-06 14:16:48,685 - ApexHarvester - INFO - ASK: [qty] @ $2.7885
+2026-01-06 14:16:48,685 - ApexHarvester - INFO - MOVR/USD: $2.7788 | 72.0bps | CAUTIOUS | Pos: $[..]
+2026-01-06 14:16:48,686 - ApexHarvester - INFO - ASK: [qty] @ $0.001226
+2026-01-06 14:16:48,687 - ApexHarvester - INFO - SNEK/USD: $0.0012 | 40.9bps | HARVESTER | Pos: $[..]
+2026-01-06 14:16:48,701 - ApexHarvester - INFO - ASK: [qty] @ $0.14862
+2026-01-06 14:16:48,702 - ApexHarvester - INFO - STORJ/USD: $0.1482 | 64.8bps | HARVESTER | Pos: $[..]
+2026-01-06 14:16:48,830 - ApexHarvester - INFO - ASK: [qty] @ $0.1208
+2026-01-06 14:16:48,831 - ApexHarvester - INFO - AIOZ/USD: $0.1206 | 33.2bps | HARVESTER | Pos: $[..]
+2026-01-06 14:17:15,767 - ApexHarvester - WARNING - MOVR/USD BUNKER (VPIN 1.00)
+2026-01-06 14:17:30,745 - ApexHarvester - INFO - FILL: SELL [qty] NPC @ $0.0143
+2026-01-06 14:17:30,746 - RiskManager - INFO - Fee paid: $0.0516
+2026-01-06 14:17:30,746 - RiskManager - INFO - Stats: 1 trades | Net fees: $-0.05 | Win rate: 0.0%
+2026-01-06 14:17:51,729 - ApexHarvester - INFO - FILL: SELL [qty] STORJ @ $0.1486
+2026-01-06 14:17:51,730 - RiskManager - INFO - Fee paid: $0.0364
+2026-01-06 14:17:51,730 - RiskManager - INFO - Stats: 2 trades | Net fees: $-0.09 | Win rate: 0.0%
+2026-01-06 14:18:07,162 - ApexHarvester - ERROR - NPC/USD error: kraken amount of NPC/USD must be greater than minimum amount precision of 0.0001
+[...]
+2026-01-06 14:18:25,699 - ApexHarvester - INFO - BID: [qty] @ $0.001173
+2026-01-06 14:18:25,699 - ApexHarvester - INFO - GARI/USD: $0.0012 | 25.5bps | CAUTIOUS | Pos: $[..]
+2026-01-06 14:18:25,699 - ApexHarvester - INFO - PONKE/USD: $0.0667 | 79.4bps | HARVESTER | Pos: $[..]
+2026-01-06 14:18:25,730 - ApexHarvester - INFO - BID: [qty] @ $0.14802
+2026-01-06 14:18:25,730 - ApexHarvester - INFO - STORJ/USD: $0.1484 | 49.9bps | CAUTIOUS | Pos: $[..]
+2026-01-06 14:18:25,747 - ApexHarvester - ERROR - NPC/USD error: kraken {"error":["EAPI:Invalid nonce"]}
+[...]
+2026-01-06 19:47:25,822 - ApexHarvester - INFO - FILL: SELL [qty] PONKE @ $0.0599
+2026-01-06 19:47:25,823 - RiskManager - INFO - Fee paid: $0.0359
+2026-01-06 19:48:01,711 - ApexHarvester - INFO - ASK: [qty] @ $0.114
+2026-01-06 19:48:01,711 - ApexHarvester - INFO - AIOZ/USD: $0.1139 | 8.8bps | HARVESTER | Pos: $[..]
+2026-01-06 19:48:04,744 - ApexHarvester - INFO - BID: [qty] @ $2.6654
+2026-01-06 19:48:04,790 - ApexHarvester - INFO - BID: [qty] @ $0.001169
+2026-01-06 19:48:04,814 - ApexHarvester - INFO - STORJ/USD: $0.1421 | 22.5bps | GHOST | Pos: $[..]
+2026-01-06 19:48:04,816 - ApexHarvester - INFO - BID: [qty] @ $0.013312
+2026-01-06 19:48:04,817 - ApexHarvester - INFO - NPC/USD: $0.0133 | 29.3bps | HARVESTER | Pos: $[..]
+2026-01-06 19:48:04,818 - ApexHarvester - INFO - ASK: [qty] @ $2.6812
+2026-01-06 19:48:04,818 - ApexHarvester - INFO - MOVR/USD: $2.6760 | 41.1bps | CAUTIOUS | Pos: $[..]
+2026-01-06 19:48:04,823 - ApexHarvester - INFO - BID: [qty] @ $0.0596
+2026-01-06 19:48:04,823 - ApexHarvester - ERROR - PONKE/USD error: kraken amount of PONKE/USD must be greater than minimum amount precision of 0.00001
+2026-01-06 19:48:04,835 - ApexHarvester - INFO - ASK: [qty] @ $0.001175
+2026-01-06 19:48:04,835 - ApexHarvester - INFO - SNEK/USD: $0.0012 | 25.6bps | HARVESTER | Pos: $[..]
+2026-01-06 19:48:04,882 - ApexHarvester - INFO - GARI/USD: $0.0011 | 46.9bps | CAUTIOUS | Pos: $[..]
+2026-01-06 19:48:12,757 - ApexHarvester - WARNING - AIOZ/USD: CSV stale (135s)
+2026-01-06 19:48:12,757 - ApexHarvester - WARNING - AIOZ/USD BUNKER (VPIN 1.00)
+[...]
+2026-01-06 22:49:51,490 - ApexMain - INFO - Canceling all orders...
+2026-01-06 22:50:12,156 - ApexMain - INFO -    PONKE/USD orders canceled
+2026-01-06 22:50:15,308 - ApexMain - INFO -    STORJ/USD orders canceled
+2026-01-06 22:50:18,400 - ApexMain - INFO -    AIOZ/USD orders canceled
+2026-01-06 22:50:21,574 - ApexMain - INFO -    SNEK/USD orders canceled
+2026-01-06 22:50:24,626 - ApexMain - INFO -    MOVR/USD orders canceled
+2026-01-06 22:50:27,654 - ApexMain - INFO -    GARI/USD orders canceled
+2026-01-06 22:50:30,702 - ApexMain - INFO -    NPC/USD orders canceled
+2026-01-06 22:50:30,986 - ApexMain - INFO - ================================================================================
+2026-01-06 22:50:30,986 - ApexMain - INFO - FINAL STATISTICS
+2026-01-06 22:50:30,986 - ApexMain - INFO - ================================================================================
+2026-01-06 22:50:30,989 - ApexMain - INFO - Total trades: 158
+2026-01-06 22:50:30,990 - ApexMain - INFO - Winning trades: 60
+2026-01-06 22:50:30,990 - ApexMain - INFO - Losing trades: 3
+2026-01-06 22:50:30,990 - ApexMain - INFO - Win rate: 95.2%
+2026-01-06 22:50:30,991 - ApexMain - INFO - Rebates earned: $0.00
+2026-01-06 22:50:30,991 - ApexMain - INFO - Fees paid: $2.97
+2026-01-06 22:50:30,992 - ApexMain - INFO - Net fees: $-2.97
+2026-01-06 22:50:30,992 - ApexMain - INFO - ================================================================================
+2026-01-06 22:50:30,992 - ApexMain - INFO - Full log saved to: apex_live_20260106_141513.log
