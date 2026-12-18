@@ -1,7 +1,7 @@
 """
 Order-book scanner for the screened pairs (first version, September 2025).
 
-Reads v1/data/final_halal_rebate_pairs.txt, fetches each pair's ticker and top-10
+Reads v1/data/screened_rebate_pairs.txt, fetches each pair's ticker and top-10
 order book from Kraken, converts volume and depth to USD and ranks the pairs that
 fall inside the spread, volume and depth limits below.
 
@@ -18,7 +18,7 @@ import ccxt
 import pandas as pd
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-INPUT_FILE_PATH = PROJECT_ROOT / "v1" / "data" / "final_halal_rebate_pairs.txt"
+INPUT_FILE_PATH = PROJECT_ROOT / "v1" / "data" / "screened_rebate_pairs.txt"
 OUTPUT_DIR = PROJECT_ROOT / "data" / "v1"
 
 MIN_USD_VOLUME = 50_000

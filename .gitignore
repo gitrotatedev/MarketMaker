@@ -19,7 +19,7 @@ apex_scan_*.csv
 apex_analysis_*.csv
 
 # Third-party page used by the v1 screening step (save your own copy locally)
-v1/screening/halal_crypto.html
+v1/screening/asset_ratings.html
 
 # Editors and OS
 .vscode/

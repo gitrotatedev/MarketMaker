@@ -1,5 +1,5 @@
 # Kraken pairs the Apex scanner watches: the 207 pairs that passed v1 screening
-# (v1/data/final_halal_rebate_pairs.txt) plus SOL/USD. One per line; '#' starts a comment.
+# (v1/data/screened_rebate_pairs.txt) plus SOL/USD. One per line; '#' starts a comment.
 AERO/EUR
 SNEK/USD
 PONKE/USD

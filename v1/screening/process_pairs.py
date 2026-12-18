@@ -1,13 +1,13 @@
 """
-Screen Kraken maker-rebate pairs against a Shariah-compliance rating list.
+Screen Kraken maker-rebate pairs against a third-party asset-rating list.
 
 Inputs (in this folder):
     rebate_pairs.txt    Kraken pairs eligible for maker rebates, one per line (e.g. AERO/EUR).
-    halal_crypto.html   A saved copy of a third-party rating page. Not included in the
+    asset_ratings.html   A saved copy of a third-party rating page. Not included in the
                         repository; save your own copy here before running.
 
 Outputs (in v1/data/):
-    final_halal_rebate_pairs.txt   pairs whose base asset is rated "Comfortable"
+    screened_rebate_pairs.txt   pairs whose base asset is rated "Comfortable"
     review_pairs.txt               base symbols not found on the rating list (check by hand)
 
 Run from the repository root:
@@ -22,9 +22,9 @@ from bs4 import BeautifulSoup
 SCREENING_DIR = Path(__file__).resolve().parent
 DATA_DIR = SCREENING_DIR.parent / "data"
 
-HALAL_HTML_FILE = SCREENING_DIR / "halal_crypto.html"
+RATINGS_HTML_FILE = SCREENING_DIR / "asset_ratings.html"
 REBATE_PAIRS_FILE = SCREENING_DIR / "rebate_pairs.txt"
-FINAL_PAIRS_OUTPUT_FILE = DATA_DIR / "final_halal_rebate_pairs.txt"
+FINAL_PAIRS_OUTPUT_FILE = DATA_DIR / "screened_rebate_pairs.txt"
 UNMATCHED_SYMBOLS_OUTPUT_FILE = DATA_DIR / "review_pairs.txt"
 
 KRAKEN_ASSETS_URL = "https://api.kraken.com/0/public/Assets"
@@ -92,7 +92,7 @@ def parse_ratings_html(html):
     return comfortable_assets, all_rated_assets
 
 
-def parse_halal_ratings(file_path):
+def parse_asset_ratings(file_path):
     """Read the saved rating page and return (comfortable_symbols, all_ratings), or (None, None)."""
     print(f"Parsing ratings from '{file_path}'...")
     try:
@@ -153,7 +153,7 @@ def write_lines(path, lines):
 
 
 def main():
-    comfortable_set, all_ratings = parse_halal_ratings(HALAL_HTML_FILE)
+    comfortable_set, all_ratings = parse_asset_ratings(RATINGS_HTML_FILE)
     if comfortable_set is None:
         sys.exit(1)
 
@@ -164,7 +164,7 @@ def main():
 
     approved, unmatched = screen_pairs(rebate_pairs, comfortable_set, all_ratings, kraken_api_map)
 
-    print(f"\nFound {len(approved)} Shariah-screened, rebate-eligible pairs.")
+    print(f"\nFound {len(approved)} screened, rebate-eligible pairs.")
     write_lines(FINAL_PAIRS_OUTPUT_FILE, approved)
     print(f"Saved to '{FINAL_PAIRS_OUTPUT_FILE}'")
 

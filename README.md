@@ -8,7 +8,7 @@ amount of capital on 6 January 2026.
 The repository holds two generations of the project:
 
 - **v1** (August to September 2025): screens Kraken's maker-rebate pairs against a
-  Shariah-compliance rating list, scans their order books, and backtests a simple
+  third-party asset-rating list, scans their order books, and backtests a simple
   inventory-skew market maker on historical trades.
 - **Apex** (January 2026): the live system. A scanner, an analyser, and a set of
   trading workers coordinated by one entry point.
@@ -124,15 +124,15 @@ file in `logs/`.
 
 ## v1: screening, first scanner and backtest
 
-**Shariah screening** (`v1/screening/process_pairs.py`). The project only trades assets
-that pass a Shariah-compliance screen, so the first step filters the universe. The script
-parses a saved copy of a third-party Shariah-compliance rating page with BeautifulSoup,
+**Asset screening** (`v1/screening/process_pairs.py`). The project only trades assets
+that pass an eligibility screen, so the first step filters the universe. The script
+parses a saved copy of a third-party asset-rating page with BeautifulSoup,
 maps Kraken asset codes to the site's tickers (Kraken's public asset API plus a manual
 map for cases such as `XBT` to `BTC` and `XDG` to `DOGE`), and keeps only pairs whose base
 asset is rated "Comfortable". Of 366 rebate-eligible pairs, 207 passed
-(`v1/data/final_halal_rebate_pairs.txt`) and 79 base symbols were not on the rating list
+(`v1/data/screened_rebate_pairs.txt`) and 79 base symbols were not on the rating list
 and were set aside for manual review (`v1/data/review_pairs.txt`). The rating page itself
-is not included; save your own copy as `v1/screening/halal_crypto.html` to rerun it.
+is not included; save your own copy as `v1/screening/asset_ratings.html` to rerun it.
 
 **Order-book scanner** (`v1/scanner.py`). For each screened pair it fetches the ticker and
 the top 10 levels of the book, computes the spread and the depth on each side, and converts
@@ -235,7 +235,7 @@ apex/
   pairs.txt         watch list (v1 screened pairs plus SOL/USD)
   paths.py          repository-relative data and log folders
 v1/
-  screening/        Shariah screening script and its input pair list
+  screening/        asset screening script and its input pair list
   data/             screening output (approved pairs, symbols for review)
   scanner.py        order-book scanner with USD conversion
   bot.py            inventory and trade-flow skew strategy
